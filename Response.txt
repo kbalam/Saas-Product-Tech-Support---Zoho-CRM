@@ -1,0 +1,13 @@
+Hi Rahul[Customer],
+
+We identified that your Gmail connection failed because Google permissions for Zoho CRM were revoked, causing an authentication mismatch (Error Code: 3001). 
+
+Resolution performed:
+- Removed the old Gmail configuration in Zoho CRM
+- Reconnected your Gmail via the OAuth flow
+- Verified email sync and connection
+
+Please confirm if everything looks fine on your end.
+
+Thanks,
+Support Team

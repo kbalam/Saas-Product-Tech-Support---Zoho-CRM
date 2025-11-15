@@ -1,0 +1,9 @@
+Issue: errorCode 3001 — OAuth token / emailId mismatch after revoked Google access.
+
+Actions:
+- Confirmed access revoked in Google Third-party access
+- Deactivated existing IMAP/OAuth connection in CRM
+- Reinitiated OAuth, completed allow flow
+- Verified Sync Status = Completed
+
+Root cause: Revoked OAuth permissions led to invalid/expired token. Resolved by reauthorization.
